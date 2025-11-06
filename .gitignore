@@ -1,0 +1,12 @@
+# Ambiente virtual
+.venv/
+venv/
+__pycache__/
+
+# Arquivos temporários
+*.pyc
+*.pyo
+*.log
+
+# Configurações locais
+.env
